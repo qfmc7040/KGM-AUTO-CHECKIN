@@ -6,6 +6,7 @@
 支持两种部署方式：
 
 - **Docker 部署（推荐）**：部署到自己的服务器 / NAS，内置定时调度 + **WebUI 控制台**（扫码登录 / 手机号登录 / 一键签到 / 账号管理），无需 GitHub Actions（见下方 [Docker 部署](#docker-部署)）
+- **Cloudflare 部署**：部署至cloudflare worker，详见 [CF-KG-CHECKIN](https://github.com/qfmc7040/CF-KG-CHECKIN)仓库
 - **GitHub Actions 部署**：Fork 本仓库白嫖 Actions，每天定时签到（见下方折叠的部署教程）
 
 登录后即可使用，目前提供二维码登录(推荐)和手机号登录(一个手机号绑定多个账号无法登录，见 [多账号登录问题](https://github.com/MakcRe/KuGouMusicApi/issues/51))
