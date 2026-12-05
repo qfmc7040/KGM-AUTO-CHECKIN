@@ -1,4 +1,7 @@
 # 酷狗概念版签到
+
+![首页](imgs/video.png)
+
 【对齐上游 KuGouMusicApi v1.6.2】
 
 自动领取 `酷狗概念VIP`，每天领取总计 `两天酷狗概念VIP`
@@ -55,6 +58,8 @@ $${\color{red}避免将PAT秘钥复制于Windows记事本中，可能存在的�
 ## Docker 部署
 
 在任意一台服务器 / NAS（能访问外网即可）上用 Docker 常驻运行，容器内置定时调度，**每天北京时间 01:10 自动签到**，不依赖 GitHub Actions 与 GitHub Secret。
+
+#### ⭐ Docker部署视频教程：[点击跳转](https://www.bilibili.com/video/BV1U41qzEELD/) ⭐
 
 ### 1. 获取代码
 
