@@ -248,6 +248,8 @@ docker compose pull && docker compose up -d --build         # 拉取新代码后
 
 1. 启用 Actions `签到`，每天北京时间 01:10 自动签到（可在 `签到.yml` 中设置 cron）。启用 Actions `仓库保活` 以保证签到可以长期执行。
 
+   > `仓库保活` 首次运行时会自动创建 `keepalive` 分支，之后的保活提交都追加到该分支，不再写入默认分支。
+
 1. （可选）配置运行结果通知
 
    在仓库 Settings → Secrets and variables → Actions 中添加对应渠道的 Secret，签到完成后将自动推送结果通知。支持以下渠道（全部可选，配置多个将同时发送）：
